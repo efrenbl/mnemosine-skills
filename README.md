@@ -12,6 +12,8 @@ An MCP server gives an agent the tools. It does not make the agent use them at t
 
 ## Set up
 
+The quickest way is the prompt at [mnemosine.io/connect.html](https://mnemosine.io/connect.html): paste it into your agent and it does the steps below.
+
 1. Install the skills (Node 22.20 or later). Use `codex` or `cursor` instead of `claude-code` if that is your agent.
 
    ```sh
